@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/azure-functions-orders.Tests/">
+    <Project Path="azure-functions-orders.Tests/OrdersApp.Tests.csproj" />
+  </Folder>
+  <Folder Name="/azure-functions-orders/">
+    <Project Path="azure-functions-orders/OrdersApp.csproj" />
+  </Folder>
+</Solution>

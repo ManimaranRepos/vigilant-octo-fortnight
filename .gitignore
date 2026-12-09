@@ -1,0 +1,16 @@
+# Build outputs
+bin/
+obj/
+publish/
+TestResults/
+
+# IDE
+.vs/
+*.user
+
+# Secrets and machine-local config
+local.settings.json
+.function-key
+
+# Archives
+*.zip
